@@ -1,0 +1,26 @@
+print("HELLO, HARSHSA")
+print("USING SPLIT METHOD")
+name1,name2 = str(input("ENTER YOUR NAME : ")).split()
+print(name1.split())
+names= "THE HARSHA CEO HARSHA CEO"
+words = names.split()
+print(words)
+names1 = "HARSHA, HELLO, HI"
+print(names1.split(','))
+names2 = "CEO : IS : BACK "
+print(names2.split(':'))
+names3 = "HELLOHELLOHELLO"
+print(names3.split('O'))
+fruits = "apple, mango, grapes, watermelon"
+print(fruits.split(',',4))
+print(fruits)
+s = "welcome"
+t = [*s]
+print(t)
+u = list(s)
+print(u)
+print(list(s))
+c = ['h','a','r']
+print(str(c))
+veg = "carrot, beetroot, onion"
+print(veg.split(',',1))
